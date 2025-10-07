@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8fff4"/>
+      <stop offset="1" stop-color="#f7fff9"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cd68a"/>
+      <stop offset="1" stop-color="#2f9e44"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="2" /></filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#sky)"/>
+  <ellipse cx="1100" cy="120" rx="180" ry="110" fill="#fff" opacity=".45" filter="url(#soft)"/>
+  <g transform="translate(200,850)">
+    <path d="M0,0 C80,-220 160,-340 240,-520" stroke="#2e7d32" stroke-width="8" fill="none"/>
+    <path d="M40,0 C120,-210 200,-330 280,-500" stroke="#2e7d32" stroke-width="6" fill="none"/>
+    <path d="M-40,0 C40,-210 120,-330 200,-520" stroke="#2e7d32" stroke-width="6" fill="none"/>
+    <g fill="url(#leaf)" stroke="#237a3a" stroke-width="1">
+      <path d="M60,-160 C20,-180 -20,-210 -80,-220 C-20,-210 20,-190 60,-160 Z"/>
+      <path d="M80,-210 C40,-230 0,-260 -60,-275 C0,-260 40,-235 80,-210 Z"/>
+      <path d="M110,-270 C70,-295 30,-325 -30,-345 C30,-325 70,-300 110,-270 Z"/>
+      <path d="M140,-330 C100,-355 60,-385 10,-405 C60,-385 100,-360 140,-330 Z"/>
+      <path d="M170,-390 C130,-415 90,-445 40,-465 C90,-445 130,-420 170,-390 Z"/>
+      <path d="M210,-140 C260,-150 300,-170 360,-180 C300,-170 260,-155 210,-140 Z"/>
+      <path d="M230,-200 C280,-215 320,-235 380,-250 C320,-235 280,-220 230,-200 Z"/>
+      <path d="M260,-260 C310,-280 350,-300 410,-320 C350,-300 310,-285 260,-260 Z"/>
+      <path d="M290,-320 C340,-345 380,-365 440,-390 C380,-365 340,-350 290,-320 Z"/>
+      <path d="M320,-380 C370,-405 410,-425 470,-455 C410,-425 370,-410 320,-380 Z"/>
+    </g>
+  </g>
+  <g transform="translate(980,820) scale(0.9)">
+    <path d="M0,0 C-60,-200 -120,-320 -180,-480" stroke="#2e7d32" stroke-width="7" fill="none"/>
+    <g fill="url(#leaf)" stroke="#237a3a" stroke-width="1">
+      <path d="M-30,-140 C-70,-160 -110,-185 -170,-195 C-110,-185 -70,-165 -30,-140 Z"/>
+      <path d="M-10,-200 C-50,-220 -90,-245 -150,-255 C-90,-245 -50,-225 -10,-200 Z"/>
+      <path d="M20,-260 C-20,-285 -60,-310 -120,-330 C-60,-310 -20,-290 20,-260 Z"/>
+      <path d="M40,-320 C0,-345 -40,-370 -100,-390 C-40,-370 0,-350 40,-320 Z"/>
+      <path d="M60,-380 C20,-405 -20,-430 -80,-455 C-20,-430 20,-410 60,-380 Z"/>
+    </g>
+  </g>
+</svg>
